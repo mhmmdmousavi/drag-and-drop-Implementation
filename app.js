@@ -4,7 +4,7 @@ const items = document.querySelectorAll('.main-div1-div1-div')
 
 console.log(sortablelist);
 console.log(items);
-// console.log(sortableList_array);
+
 for (let item of [...items]) {
 
     item.addEventListener('dragstart', (e) => {
